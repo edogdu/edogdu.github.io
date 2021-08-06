@@ -5,9 +5,11 @@ title: Students
 ---
 
 <ul type="disc">
-<li>Betul Bayrak, MS, Fall 2019<br/>
+<li>Betul Bayrak, MS, 2020<br/>
 Thesis: Evaluation of graph embedding based reasoning over knowledge bases</li>
-<li><a href="https://www.linkedin.com/in/osama-faker-6a1727134/">Osama Faker</a>, MS, Fall 2018<br />
+<li>Baransel Saginda, MS, 2020<br/>
+Thesis: Deep learning based log anomaly detection with time differences</li>
+<li><a href="https://www.linkedin.com/in/osama-faker-6a1727134/">Osama Faker</a>, MS, 2019<br />
 Thesis: Intrusion Detection Using Big Data and Deep Learning Techniques</li>
 <li><a href="https://www.linkedin.com/in/gokeronur/" target="_blank" rel="noopener">Onur Göker</a>, MS, Fall 2017<br />
 Thesis: Spam filtering using big data and deep learning</li>
