@@ -4,6 +4,9 @@ permalink: students.html
 title: Students
 ---
 
+
+<b>Graudate Students<b/>
+<br/>
 <ul type="disc">
 <li>Betul Bayrak, MS, 2020<br/>
 Thesis: Evaluation of graph embedding based reasoning over knowledge bases</li>
