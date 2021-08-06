@@ -11,6 +11,8 @@ Thesis: Evaluation of graph embedding based reasoning over knowledge bases</li>
 Thesis: Deep learning based log anomaly detection with time differences</li>
 <li><a href="https://www.linkedin.com/in/osama-faker-6a1727134/">Osama Faker</a>, MS, 2019<br />
 Thesis: Intrusion Detection Using Big Data and Deep Learning Techniques</li>
+<li>Amal Bashir Aboubaker Alsaeh, MS, 2018<br/>
+Thesis: Parallel association rule mining on semantic and big IoT data</li>
 <li><a href="https://www.linkedin.com/in/gokeronur/" target="_blank" rel="noopener">Onur Göker</a>, MS, Fall 2017<br />
 Thesis: Spam filtering using big data and deep learning</li>
 <li><a href="https://www.linkedin.com/in/nazlı-nazlı-b03a3b96/" target="_blank" rel="noopener">Nazlı Nazlı</a>, MS, Fall 2017<br />
