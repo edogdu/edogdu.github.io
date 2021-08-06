@@ -4,6 +4,18 @@ permalink: students.html
 title: Students
 ---
 
+<b>Undergraduate Students</b>
+<br/>
+<ul type="disc">
+<li>Minh (Mia) Huynh, 2022<br/>
+Project: Predicting the Spread of COVID-19 Pandemic Using Machine Learning Models on Twitter Data</li>
+<li>Thai Ly, 2022<br/>
+Project: Intelligent IoT Network Security on Embedded Systems</li>
+<li>Duc Huy Nguyen, 2022<br/>
+Project: Covid-19 Tweets and Politics</li>
+<li>Zachary German, 2021 (now with Amazon Web Service)<br/>
+Project: Political Polarization on Twitter</li>
+</ul>
 
 <b>Graudate Students</b>
 <br/>
