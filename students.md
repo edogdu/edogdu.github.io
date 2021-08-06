@@ -5,13 +5,15 @@ title: Students
 ---
 
 <ul type="disc">
+<li>Betul Bayrak, MS, Fall 2019<br/>
+Thesis: Evaluation of graph embedding based reasoning over knowledge bases</li>
 <li><a href="https://www.linkedin.com/in/osama-faker-6a1727134/">Osama Faker</a>, MS, Fall 2018<br />
 Thesis: Intrusion Detection Using Big Data and Deep Learning Techniques</li>
 <li><a href="https://www.linkedin.com/in/gokeronur/" target="_blank" rel="noopener">Onur Göker</a>, MS, Fall 2017<br />
 Thesis: Spam filtering using big data and deep learning</li>
 <li><a href="https://www.linkedin.com/in/nazlı-nazlı-b03a3b96/" target="_blank" rel="noopener">Nazlı Nazlı</a>, MS, Fall 2017<br />
 Thesis: Analysis of machine learning-based <span class="il">spam</span> <span class="il">filtering</span> techniques</li>
-<li><a href="https://www.linkedin.com/in/semih-yumusak-163a7385/" target="_blank" rel="noopener">Semih Yumuşak</a>, PhD, Fall 2017 (Co-advised) (Selçuk University)<br />
+<li><a href="https://www.linkedin.com/in/semih-y-163a7385/" target="_blank" rel="noopener">Semih Yumuşak</a>, PhD, Fall 2017 (Co-advised) (Selçuk University)<br />
 Dissertation: A novel method to discover and analyze linked data sources</li>
 <li>Hussein Ali Ahmed Ahmed, MS, Fall 2017<br />
 Thesis: Predicting The Risk of Seizing State Lands Using Data Mining Techniques</li>
