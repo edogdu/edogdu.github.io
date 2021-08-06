@@ -5,7 +5,7 @@ title: Students
 ---
 
 
-<b>Graudate Students<b/>
+<b>Graudate Students</b>
 <br/>
 <ul type="disc">
 <li>Betul Bayrak, MS, 2020<br/>
