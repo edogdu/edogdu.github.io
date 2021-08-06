@@ -13,8 +13,8 @@ Professor of Computer Science at <a href="https://www.angelo.edu/content/profile
 Research Interests:
 - Big Data
 - Data science and machine learning
-- <a href="https://www.w3.org/standards/semanticweb/" target="_blank">Semantic web</a> and <a href="http://linkeddata.org" target="_blank">linked data</a>
 - Cybersecurity
+- <a href="https://www.w3.org/standards/semanticweb/" target="_blank">Semantic web</a> and <a href="http://linkeddata.org" target="_blank">linked data</a>
 - Internet of Things (IoT)
 
 Publications:
