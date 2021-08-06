@@ -13,7 +13,7 @@ Project: Predicting the Spread of COVID-19 Pandemic Using Machine Learning Model
 Project: Intelligent IoT Network Security on Embedded Systems</li>
 <li>Duc Huy Nguyen, 2022<br/>
 Project: Covid-19 Tweets and Politics</li>
-<li>Zachary German, 2021 (now with Amazon Web Service)<br/>
+<li><a href="https://www.linkedin.com/in/zachary-german-78960b16a/">Zachary German</a>, 2021 (now with Amazon Web Service)<br/>
 Project: Political Polarization on Twitter</li>
 </ul>
 
