@@ -7,7 +7,7 @@ title: Students
 <b>Undergraduate Students</b>
 <br/>
 <ul type="disc">
-<li>Minh (Mia) Huynh, 2022<br/>
+  <li><a href="https://www.linkedin.com/in/minh-huynh-087497161/">Minh (Mia) Huynh</a>, 2021 (now Software Engineer at Microsoft Azure)<br/>
 Project: Predicting the Spread of COVID-19 Pandemic Using Machine Learning Models on Twitter Data</li>
 <li>Thai Ly, 2022<br/>
 Project: Intelligent IoT Network Security on Embedded Systems</li>
