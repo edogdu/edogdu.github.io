@@ -11,7 +11,7 @@ title: Students
 Project: Predicting the Spread of COVID-19 Pandemic Using Machine Learning Models on Twitter Data</li>
 <li>Thai Ly, 2022<br/>
 Project: Intelligent IoT Network Security on Embedded Systems</li>
-<li>Duc Huy Nguyen, 2022 (now MS student at Boston University)<br/>
+  <li><a href="https://www.linkedin.com/in/duc-huy-nguyen-772563160">Duc Huy Nguyen</a>, 2022 (now MS student at Boston University)<br/>
 Project: Covid-19 Tweets and Politics</li>
 <li><a href="https://www.linkedin.com/in/zachary-german-78960b16a/">Zachary German</a>, 2021 (now Software Development Engineer at Amazon Web Services)<br/>
 Project: Political Polarization on Twitter</li>
