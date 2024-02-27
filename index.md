@@ -22,6 +22,7 @@ Publications:
 - <a href="https://www.researchgate.net/profile/Erdogan_Dogdu" target="_blank">ResearchGate profile</a>
 - <a href="https://angelo.academia.edu/ErdoganDogdu" target="_blank">Academia profile</a>
 
+{% include icon-linkedin.html username="erdogandogdu" %} /
 {% include icon-github.html username="edogdu" %} /
 {% include icon-twitter.html username="erdogandogdu" %} /
 <i class='fa fa-fire'></i> <a href="http://edogdu.github.io">website</a>
