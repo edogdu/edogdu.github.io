@@ -8,7 +8,7 @@ title: Teaching
 <li><a title="Introduction to Programming for Data Science" href="https://angelo.campusconcourse.com/view_syllabus?course_id=8123" target="_blank" rel="noopener">CS 6300 Introduction to Programming for Data Science</a></li>
 <li><a title="Software Engineering" href="https://angelo.campusconcourse.com/view_syllabus?course_id=8093" target="_blank" rel="noopener">CS 4306 Software Engineering</a></li>
 <li><a title="Computer Networks" href="https://angelo.campusconcourse.com/view_syllabus?course_id=8141" target="_blank" rel="noopener">CS 6314 Computer Networks</a></li>
-<li><a title="Computer and Network Security" href="[https://angelo.campusconcourse.com/view_syllabus?course_id=8141](https://angelo.campusconcourse.com/view_syllabus?course_id=8175)" target="_blank" rel="noopener">CS 6314 Computer and Network Security</a></li>
+<li><a title="Computer and Network Security" href="https://angelo.campusconcourse.com/view_syllabus?course_id=8141" target="_blank" rel="noopener">CS 6314 Computer and Network Security</a></li>
 </ul>
 
 <h2>Spring 2022</h2>
