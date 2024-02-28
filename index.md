@@ -22,10 +22,10 @@ Publications:
 - <a href="https://www.researchgate.net/profile/Erdogan_Dogdu" target="_blank">ResearchGate profile</a>
 - <a href="https://angelo.academia.edu/ErdoganDogdu" target="_blank">Academia profile</a>
 
-<i class='fa fa-fire'></i> <a href="https://www.linkedin.com/in/erdogandogdu/">LinkedIn</a> /
 {% include icon-github.html username="edogdu" %} /
 {% include icon-twitter.html username="erdogandogdu" %} /
-<i class='fa fa-fire'></i> <a href="http://edogdu.github.io">website</a>
+<i class='fa fa-fire'></i> <a href="http://edogdu.github.io">website</a> /
+<i class='fa fa-fire'></i> <a href="https://www.linkedin.com/in/erdogandogdu/">LinkedIn</a> /
 
 <i class="fa fa-envelope" aria-hidden="true"></i> erdogandogdu [at] gmail [dot] com
 
