@@ -14,7 +14,7 @@ Research Interests:
 - Big Data
 - Data science and machine learning
 - Cybersecurity
-- <a href="https://www.w3.org/standards/semanticweb/" target="_blank">Semantic web</a> and <a href="http://linkeddata.org" target="_blank">linked data</a>
+- <a href="https://www.w3.org/standards/semanticweb/" target="_blank">Semantic web</a>, <a href="http://linkeddata.org" target="_blank">linked data</a>, knowledge graphs
 - Internet of Things (IoT)
 
 Publications:
