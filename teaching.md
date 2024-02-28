@@ -19,6 +19,11 @@ title: Teaching
 <li><a title="Computer and Network Security" href="https://angelo.campusconcourse.com/view_syllabus?course_id=8141" target="_blank" rel="noopener">CS 6314 Computer and Network Security</a></li>
 </ul>
 
+<h2>Summer 2023</h2>
+<ul>
+<li><a title="Big Data" href="https://angelo.campusconcourse.com/view_syllabus?course_id=6791" target="_blank" rel="noopener">CS 6335 Big Data</a></li>
+</ul>
+
 <h2>Spring 2023</h2>
 <ul>
 <li><a title="Introduction to Data Science" href="https://angelo.campusconcourse.com/view_syllabus?course_id=10674" target="_blank" rel="noopener">CS 4330 Introduction to Data Science</a></li>
