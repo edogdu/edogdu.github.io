@@ -3,6 +3,14 @@ layout: page
 permalink: teaching.html
 title: Teaching
 ---
+<h2>Spring 2024</h2>
+<ul>
+<li><a title="Introduction to Programming for Data Science" href="https://angelo.campusconcourse.com/view_syllabus?course_id=8123" target="_blank" rel="noopener">CS 6300 Introduction to Programming for Data Science</a></li>
+<li><a title="Introduction to Data Science" href="https://angelo.campusconcourse.com/view_syllabus?course_id=10674" target="_blank" rel="noopener">CS 4330 Introduction to Data Science</a></li>
+<li><a title="Data Science" href="" target="_blank" rel="noopener">CS 6330 Introduction to Data Science</a></li>
+<li><a title="Software Security" href="https://angelo.campusconcourse.com/view_syllabus?course_id=10731" target="_blank" rel="noopener">CS 6317 Software Security</a></li>
+</ul>
+
 <h2>Fall 2023</h2>
 <ul>
 <li><a title="Introduction to Programming for Data Science" href="https://angelo.campusconcourse.com/view_syllabus?course_id=8123" target="_blank" rel="noopener">CS 6300 Introduction to Programming for Data Science</a></li>
