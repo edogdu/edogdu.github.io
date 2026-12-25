@@ -17,11 +17,32 @@ Project: Covid-19 Tweets and Politics</li>
 Project: Political Polarization on Twitter</li>
 </ul>
 
-<b>Graudate Students</b>
+<b>Graduate Students (Angelo State University)</b>
 <br/>
 <ul type="disc">
+<li>Shinhyuk Park, MS, 2026<br/>
+Thesis: Enhancing Cyberchat with Confidence-Gated Entity Anchoring: Evidence Selection Over A Cybersecurity Knowledge Graph</li>
+<li>Sun Darith Heng, MS, 2026<br/>
+Thesis: Retrieval-Based CWE Classification through CVE Label Aggregation</li>
+<li>William Mitchell, MS, 2026<br/>
+Thesis: LLM-Driven CTI Extraction and Alignment: Towards Meaningful Cyber Threat Knowledge Graphs</li>
+<li>Kibrom Bahlibi, MS, 2026<br/>
+Thesis: Beyond Single Hop: Link Prediction Through Multi-Hop Reasoning in Malware Knowledge Graph</li>
+<li>Diego Sanchez, MS, 2025<br/>
+Thesis: Augmenting The Unified Cybersecurity Knowledge Graph Using RAG and Knowledge Graph AI For Enhanced Threat Detection</li>
+<li>William Merry, MS, 2023<br/>
+Thesis: Virtual Networking Cybersecurity and Vulnerabilities In Cloud Computing Applications: A Systematic Review</li>
+</ul>
+
+<b>Graduate Students (&Ccedil;ankaya and TOBB ETU, Turkey; Georgia State, USA)</b>
+<br/>
+<ul type="disc">
+<li>Selim Surucu, MS, &Ccedil;ankaya University, 2020<br/>
+Thesis: Measuring Political Polarization Using Big Data</li>
 <li>Betul Bayrak, MS, 2020<br/>
 Thesis: Evaluation of graph embedding based reasoning over knowledge bases</li>
+<li>Hamza Haruna Mohammed, MS, 2019<br/>
+Thesis: Multi-Label Classification of Text Documents Using Deep Learning</li>
 <li>Baransel Saginda, MS, 2020<br/>
 Thesis: Deep learning based log anomaly detection with time differences</li>
 <li><a href="https://www.linkedin.com/in/osama-faker-6a1727134/">Osama Faker</a>, MS, 2019<br />

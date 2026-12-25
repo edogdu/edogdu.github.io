@@ -3,6 +3,44 @@ layout: page
 permalink: teaching.html
 title: Teaching
 ---
+<h2>Courses at Angelo State University (2019&ndash;present)</h2>
+<b>Undergraduate</b>
+<ul>
+<li>CS 1314 Introduction to Programming (Python)</li>
+<li>CS 1351 Java Programming</li>
+<li>CS 3311 Database Systems</li>
+<li>CS 4302 Operating Systems</li>
+<li>CS 4306 Software Engineering</li>
+<li>CS 4318 Artificial Intelligence</li>
+<li>CS 4330 Data Science</li>
+<li>CS 4091 Undergraduate Research</li>
+</ul>
+<b>Graduate</b>
+<ul>
+<li>CS 6300 Programming for Data Science</li>
+<li>CS 6314 Computer Networks</li>
+<li>CS 6315 Computer and Network Security</li>
+<li>CS 6317 Software Security</li>
+<li>CS 6330 Data Science</li>
+<li>CS 6335 Big Data</li>
+<li>CS 6337 Semantic Web</li>
+<li>CS 6338 Knowledge Engineering</li>
+</ul>
+
+<h2>Experiential and Applied Learning</h2>
+<ul>
+<li><b>Industry-partnered courses (2023&ndash;present):</b> project- and lab-based learning with Barrios Tech (NASA project), United Health, Shannon Health, and Microchip Technology in Software Engineering, Data Science, and Senior Design Project.</li>
+<li><b>Project Defender (2023&ndash;present):</b> graduate and undergraduate teams work with local non-profit organizations and produce cybersecurity assessment reports in networks, network security, and software security courses.</li>
+</ul>
+
+<h2>Outreach Programs</h2>
+<ul>
+<li>Director, Summer Code Camp (2020&ndash;present)</li>
+<li>Director, Summer Cybersecurity (CyberPatriot) Camps (2022&ndash;2024)</li>
+<li>Director, Summer Cybersecurity Teachers&rsquo; Workshop (2022&ndash;2024)</li>
+</ul>
+
+<h2>Past Semesters</h2>
 <h2>Spring 2024</h2>
 <ul>
 <li><a title="Introduction to Data Science" href="https://angelo.campusconcourse.com/view_syllabus?course_id=10674" target="_blank" rel="noopener">CS 4330 Introduction to Data Science</a></li>
