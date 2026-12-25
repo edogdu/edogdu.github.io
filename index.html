@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erdoğan Doğdu, Ph.D. | Professor of Computer Science, Angelo State University</title>
+<meta name="description" content="Erdoğan Doğdu is Professor of Computer Science at Angelo State University and director of the AI Lab. Research in knowledge graphs, cybersecurity, applied machine learning, and big data.">
+<meta name="theme-color" content="#070b1a">
+<meta property="og:title" content="Erdoğan Doğdu, Ph.D.">
+<meta property="og:description" content="Knowledge graphs, cybersecurity, applied machine learning, and big data. Professor of Computer Science, Angelo State University.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://edogdu.github.io/assets/img/portrait.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t);
+  else if (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) document.documentElement.setAttribute('data-theme','light'); } catch(e){}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Home"><span class="brand__mark">ED</span><span class="brand__name">Erdoğan Doğdu</span></a>
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#lab">AI Lab</a>
+      <a href="#publications">Publications</a>
+      <a href="#funding">Funding</a>
+      <a href="#students">Students</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#career">Career</a>
+      <a href="#service">Service</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle light and dark theme" title="Toggle theme"></button>
+      <button class="icon-btn nav__burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <canvas id="graph" aria-hidden="true"></canvas>
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <a class="eyebrow" id="eyebrowLab" href="https://sites.google.com/view/lab4ai" target="_blank" rel="noopener"><span class="pulse"></span> AI Lab · Angelo State University ↗</a>
+      <h1 id="heroName"></h1>
+      <p class="hero__role" id="heroRole"></p>
+      <p class="hero__focus">Working on <span class="rotator" id="rotator" aria-live="polite"></span></p>
+      <p class="hero__tag" id="heroTag"></p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#publications">Explore publications</a>
+        <a class="btn btn--ghost" id="ctaScholar" target="_blank" rel="noopener">Google Scholar ↗</a>
+        <a class="btn btn--ghost" id="ctaCv" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="portrait">
+        <div class="portrait__ring"></div>
+        <img src="assets/img/portrait.jpg" alt="Portrait of Erdoğan Doğdu" width="800" height="800">
+        <div class="chip chip--a"><b id="chipH">24</b><span>h-index</span></div>
+        <div class="chip chip--b"><b id="chipAwards">3</b><span>best paper awards</span></div>
+        <div class="chip chip--c"><b>ARL · NSA</b><span>funded research</span></div>
+      </div>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#stats" aria-label="Scroll to highlights"><span></span></a>
+</section>
+
+<section class="stats" id="stats">
+  <div class="wrap">
+    <div class="stats__grid" id="statsGrid"></div>
+    <p class="stats__note" id="statsNote"></p>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap about">
+    <div class="about__text reveal">
+      <p class="kicker">About</p>
+      <h2>Making sense of complex data, securely</h2>
+      <div id="bio"></div>
+      <div class="edu" id="edu"></div>
+    </div>
+    <aside class="about__awards reveal">
+      <h3>Recent honors</h3>
+      <ul class="awardlist" id="awardList"></ul>
+    </aside>
+  </div>
+</section>
+
+<section class="section section--alt" id="research">
+  <div class="wrap">
+    <div class="section__head reveal"><p class="kicker">Research</p><h2>What the AI Lab works on</h2>
+      <p class="lede">Four connected threads, from foundations in data and the semantic web to applied, explainable AI for security.</p></div>
+    <div class="cards cards--4" id="interests"></div>
+    <div class="pipeline reveal" id="pipeline" aria-label="Research pipeline: threat reports to knowledge graph to answers"></div>
+  </div>
+</section>
+
+<section class="section" id="lab">
+  <div class="wrap">
+    <div class="section__head reveal"><p class="kicker">AI Lab</p><h2>Angelo State University AI Lab</h2>
+      <p class="lede" id="labMission"></p></div>
+    <div class="labtop reveal">
+      <div class="vision"><h3>Vision</h3><p id="labVision"></p><div class="focus" id="labFocus"></div></div>
+      <div class="labnews"><h3>Lab news</h3><ul id="labNews"></ul></div>
+    </div>
+    <h3 class="subhead reveal">Projects</h3>
+    <div class="cards cards--3" id="labProjects"></div>
+    <h3 class="subhead reveal">People</h3>
+    <div class="people reveal" id="labPeople"></div>
+    <div class="labfoot reveal"><div id="labPartners"></div><div class="labbtns" id="labLinks"></div></div>
+  </div>
+</section>
+
+<section class="section section--alt" id="publications">
+  <div class="wrap">
+    <div class="section__head reveal"><p class="kicker">Publications</p><h2>Papers, books, and chapters</h2>
+      <p class="lede" id="pubLede"></p></div>
+    <div class="reveal"><div class="yearchart" id="yearChart" role="img" aria-label="Publications per year"></div></div>
+    <div class="toolbar reveal">
+      <label class="search"><span class="sr">Search publications</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="pubSearch" type="search" placeholder="Search title, author, venue…" autocomplete="off"></label>
+      <div class="chips" id="pubTypes" role="group" aria-label="Filter by type"></div>
+      <label class="toggle"><input type="checkbox" id="pubAwards"><span>Awards only</span></label>
+      <button class="link-btn" id="pubClear" hidden>Clear filters</button>
+    </div>
+    <p class="count" id="pubCount" aria-live="polite"></p>
+    <ol class="publist" id="pubList"></ol>
+    <div class="center"><button class="btn btn--ghost" id="pubMore">Show more</button></div>
+  </div>
+</section>
+
+<section class="section" id="funding">
+  <div class="wrap">
+    <div class="section__head reveal"><p class="kicker">Funding</p><h2>Funded research</h2>
+      <p class="lede">Support from federal agencies, industry, and international programs.</p></div>
+    <div class="fundsum reveal" id="fundSum"></div>
+    <div class="tabs reveal" role="tablist" id="fundTabs"></div>
+    <div class="grants" id="grantList"></div>
+  </div>
+</section>
+
+<section class="section section--alt" id="students">
+  <div class="wrap">
+    <div class="section__head reveal"><p class="kicker">Students</p><h2>Theses and dissertations advised</h2>
+      <p class="lede" id="stuLede"></p></div>
+    <div class="tabs reveal" role="tablist" id="stuTabs"></div>
+    <div class="students" id="stuList"></div>
+  </div>
+</section>
+
+<section class="section" id="teaching">
+  <div class="wrap">
+    <div class="section__head reveal"><p class="kicker">Teaching</p><h2>Teaching and program building</h2>
+      <p class="lede">Hands-on, project-based courses, built with local and national partners.</p></div>
+    <div class="cards cards--4" id="experiential"></div>
+    <div class="courses reveal">
+      <div><h3>Undergraduate</h3><ul class="coursegrid" id="ugCourses"></ul></div>
+      <div><h3>Graduate</h3><ul class="coursegrid" id="gCourses"></ul></div>
+    </div>
+    <h3 class="subhead reveal">Programs launched at Angelo State</h3>
+    <ol class="mini-timeline reveal" id="programs"></ol>
+  </div>
+</section>
+
+<section class="section section--alt" id="career">
+  <div class="wrap">
+    <div class="section__head reveal"><p class="kicker">Career</p><h2>Academic path</h2></div>
+    <div class="timeline" id="timeline"></div>
+  </div>
+</section>
+
+<section class="section" id="service">
+  <div class="wrap">
+    <div class="section__head reveal"><p class="kicker">Service</p><h2>Talks, editorial work, and service</h2></div>
+    <div class="twocol">
+      <div class="reveal"><h3>Recent talks and panels</h3><ul class="talks" id="talks"></ul></div>
+      <div class="reveal" id="serviceAcc"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="contact__card reveal">
+      <div>
+        <p class="kicker">Contact</p>
+        <h2>Let’s talk research</h2>
+        <p class="lede">Interested in collaborating, joining the AI Lab, or inviting me to speak? Get in touch.</p>
+        <div class="contact__links" id="contactLinks"></div>
+      </div>
+      <address id="contactInfo"></address>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <span id="footLeft"></span>
+    <span>Content last updated from CV, December 2026 · <a href="https://github.com/edogdu/edogdu.github.io" target="_blank" rel="noopener">Source</a></span>
+  </div>
+</footer>
+
+<noscript><p style="padding:2rem;text-align:center">This site needs JavaScript to display its content. Find my CV at <a href="https://www.angelo.edu/faculty/cv/edogdu.pdf">angelo.edu</a>.</p></noscript>
+<script src="assets/js/graph.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

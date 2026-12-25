@@ -1,0 +1,50 @@
+[
+ {
+  "date": "Nov 17, 2025",
+  "title": "Knowledge Graphs in AI-Driven Cybersecurity",
+  "where": "Computer Science, Texas Tech University",
+  "kind": "Talk"
+ },
+ {
+  "date": "Oct 7, 2025",
+  "title": "Cybersecurity and AI",
+  "where": "Fall 2025 Workshop on Cybersecurity and Artificial Intelligence",
+  "kind": "Panel"
+ },
+ {
+  "date": "Feb 6, 2025",
+  "title": "AI Discussion",
+  "where": "Concho Valley Tech Alliance",
+  "kind": "Panel"
+ },
+ {
+  "date": "Dec 11, 2024",
+  "title": "AI and Cybersecurity",
+  "where": "Technical Exchange Meeting (TEM) 13, Savannah, GA",
+  "kind": "Panel"
+ },
+ {
+  "date": "Sep 13, 2023",
+  "title": "Addressing the Skills Gap and Talent Shortage",
+  "where": "Digital CxO Summit",
+  "kind": "Talk"
+ },
+ {
+  "date": "May 30, 2019",
+  "title": "Digital Transformation and Education",
+  "where": "Çankaya Modern Technologies Meeting",
+  "kind": "Talk"
+ },
+ {
+  "date": "Nov 6, 2018",
+  "title": "Big Data Revolution",
+  "where": "Çankaya University",
+  "kind": "Talk"
+ },
+ {
+  "date": "May 23, 2017",
+  "title": "Open Semantic Data",
+  "where": "Open Data National Conference, Ankara",
+  "kind": "Talk"
+ }
+]
