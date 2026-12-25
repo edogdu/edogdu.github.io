@@ -17,6 +17,23 @@ title: Research
 {% include image.html url="/images/sem_web.jpg" caption="" height="300px" align="right" %} 
 
 
+### Cybersecurity, Knowledge Graphs, and Applied AI
+
+Our AI Lab at Angelo State University (est. 2023) works on applying knowledge graphs, large language models, and machine learning to cybersecurity. Current directions include (1) building cybersecurity knowledge graphs from cyber threat intelligence (CTI) reports, with LLM-based triple extraction, canonicalization, validation, and MITRE ATT&amp;CK alignment, (2) natural-language and text-to-Cypher querying and retrieval-augmented reasoning over cybersecurity knowledge graphs, (3) link prediction and multi-hop reasoning in malware knowledge graphs, (4) explainable anomaly and intrusion detection for critical infrastructure systems, and (5) cyber hygiene assessment and AI-assisted remediation.
+
+##### Recent Publications
+
+- Bahlibi, K., Le, L., Choupani, R., and Dogdu, E. (2026). CypherAgent: Auditable Schema-Grounded Text-to-Cypher for CTI Knowledge Graphs. IEEE GAISS 2026. *Best Paper Award.*
+- Waldrop, S., Dogdu, E., and Choupani, R. (2026). Digital Precognition: Teaching Transformers to Map Cyber Threats Before Analysts Can. IEEE International Conference on AI in Cybersecurity. *Best Paper Award.*
+- Andrejeus, V., Dogdu, E., and Choupani, R. (2026). SAGE-CH: Read-Only Cyber Hygiene Assessment with Knowledge Graphs and AI Remediation. IEEE COMPSAC 2026.
+- Mitchell, W., Dogdu, E., and Choupani, R. (2026). LoRA-Driven CTI Triple Extraction and Knowledge Graph Construction. IEEE COMPSAC 2026.
+- Sanchez, D., Dogdu, E., and Choupani, R. (2026). Augmenting the Unified Cybersecurity Knowledge Graph Using RAG for Enhanced Threat Detection. IEEE WCCI 2026.
+- Boyer, A., Dogdu, E., Choupani, R., et al. (2024). Toward a Unified Cybersecurity Knowledge Graph: Leveraging Ontologies and Open Data Sources. Springer CCIS. *Best Paper Award, Southwest Data Science Conference 2024.*
+
+See the <a href="/publications/">Publications</a> page for more.
+
+---
+
 ### Semantic Web and Linked Data
 
 <a href="https://www.w3.org/standards/semanticweb/" target="_new">Semantic Web</a> is made up of technologies that will shape the future of the Web (also referred to as Web 3.0) is envisioned to overcome the shortcomings of the current Web. The future Web will continue to be a Web of Documents, but at the same time it will be a data network (also called "Web of Data"). This data network (Semantic Web) will be easily used by not just people, but by machines, computers, and software, and the desired information will be found much faster and easier. In the field of semantic web, we are working on the design and development of (1) ontology-based complex software systems, (2) discovery and analysis of "<a href="http://linkeddata.org" target="_new">linked data</a>" (semantic knowledgebases), and (3) semantic processing of text using linked data, such as text categorization. These studies will lead to the development of question answering systems, smart search engines, and smart digital assistants.
@@ -56,6 +73,18 @@ Data in digital form keeps growing with the advances in Internet and Web technol
 
 
 <h2>Funded Research Projects</h2>
+<h3>Recent and Current</h3>
+<ul>
+<li><strong>SaTC 2.0: RES: Cross-Layer Security Invariants for Trustworthy Attack Detection and Attribution in Heterogeneous Industrial Control Systems</strong> (Co-PI). NSF SaTC Program. Pending. Budget: $1,074,254.</li>
+<li><strong>CPS-FR: Semantic-Aware Digital Twins for Resilient and Explainable Cyber-Physical Systems</strong> (PI). NSF FutureCore Program. Pending. Budget: $800,000.</li>
+<li><strong>SIEMS: Secure and Intelligent Emergency Management System</strong> (PI). 2025 Collaboration Award, Texas A&amp;M Engineering Experiment Station (TEES) Annual Research Conference (TARC). 2025&ndash;2026. $2,500.</li>
+<li><strong>Cyber Threat Intelligence Solutions Using Knowledge Graphs</strong> (PI; &ldquo;Knowledge Graph-based Explainable-AI Framework for Critical Infrastructure Systems&rdquo; and co-PI on &ldquo;Cyber Threat Intelligence Framework Based on Cybersecurity Knowledge Graph&rdquo;). Army Research Laboratory (U.S. Department of Defense), sub-award in &ldquo;Research and Workforce Development in the area of Cybersecurity.&rdquo; 2024&ndash;2026. $299,999.</li>
+<li><strong>Trustworthy Cyber Intelligence</strong> (PI). 2024 TEES TARC Collaboration Award. 2024&ndash;2025. $2,500.</li>
+<li><strong>Cybersecurity Education Innovation</strong> (Co-PI; PI: Dr. Greg White). NSA. Sep 2022&ndash;Aug 2024. $1,670,000.</li>
+<li><strong>CyberEye Project</strong> (Co-PI; PI: Dr. Eman Hammad). 2021 TEES TARC Award. $10,000.</li>
+<li><strong>ASU Cybersecurity Capacity Building Project</strong> (Co-PI; PI: Dr. Topliff). NSA. Sep 2021&ndash;Aug 2022. $295,402.</li>
+</ul>
+<h3>Earlier Projects</h3>
 <p><strong><a href="https://itea3.org/project/seas.html" target="_blank">SEAS: Smart Energy Aware Systems</a></strong><br />
 Increasing energy efficiency and sustainability via smart energy aware systems in building and micro-grid environments. Use case analysis, SEAS information model and ontology design, SEAS information exchange and web services platform design.</p>
 <ul>
