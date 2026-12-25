@@ -1,0 +1,92 @@
+{
+ "undergrad": [
+  [
+   "CS 1314",
+   "Intro to Programming (Python)"
+  ],
+  [
+   "CS 1351",
+   "Java Programming"
+  ],
+  [
+   "CS 3311",
+   "Database Systems"
+  ],
+  [
+   "CS 4302",
+   "Operating Systems"
+  ],
+  [
+   "CS 4306",
+   "Software Engineering"
+  ],
+  [
+   "CS 4318",
+   "Artificial Intelligence"
+  ],
+  [
+   "CS 4330",
+   "Data Science"
+  ],
+  [
+   "CS 4091",
+   "Undergraduate Research"
+  ]
+ ],
+ "grad": [
+  [
+   "CS 6300",
+   "Programming for Data Science"
+  ],
+  [
+   "CS 6314",
+   "Computer Networks"
+  ],
+  [
+   "CS 6315",
+   "Computer and Network Security"
+  ],
+  [
+   "CS 6317",
+   "Software Security"
+  ],
+  [
+   "CS 6330",
+   "Data Science"
+  ],
+  [
+   "CS 6335",
+   "Big Data"
+  ],
+  [
+   "CS 6337",
+   "Semantic Web"
+  ],
+  [
+   "CS 6338",
+   "Knowledge Engineering"
+  ]
+ ],
+ "experiential": [
+  {
+   "title": "Industry-partnered courses",
+   "years": "2023–present",
+   "text": "Project- and lab-based learning with Barrios Tech (NASA project), United Health, Shannon Health, and Microchip Technology in Software Engineering, Data Science, and Senior Design."
+  },
+  {
+   "title": "Project Defender",
+   "years": "2023–present",
+   "text": "Graduate and undergraduate teams assess the cybersecurity of local non-profit organizations and deliver assessment reports under faculty supervision."
+  },
+  {
+   "title": "Summer Code Camp",
+   "years": "2020–present",
+   "text": "Director of Angelo State's summer coding camp for K-12 students."
+  },
+  {
+   "title": "CyberPatriot Camps & Teachers' Workshop",
+   "years": "2022–2024",
+   "text": "Director of summer cybersecurity camps and the Summer Cybersecurity Teachers' Workshop."
+  }
+ ]
+}

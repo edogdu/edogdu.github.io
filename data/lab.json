@@ -1,0 +1,212 @@
+{
+ "name": "AI Lab",
+ "url": "https://sites.google.com/view/lab4ai",
+ "dept": "Department of Computer Science, Angelo State University",
+ "mission": "Advance the understanding and use of AI through research, hands-on education, and collaborative problem-solving, so students and researchers can build ethical, secure, and impactful AI solutions for real-world problems.",
+ "vision": "Become a leading center for applied AI research and education, known for turning ideas into practical innovations with students, faculty, and industry partners building trustworthy, human-centered, and resilient technologies.",
+ "focus": [
+  "Data science",
+  "Cybersecurity",
+  "Intelligent systems",
+  "Knowledge graphs",
+  "Machine learning",
+  "Autonomous systems"
+ ],
+ "links": [
+  {
+   "label": "Lab website",
+   "url": "https://sites.google.com/view/lab4ai"
+  },
+  {
+   "label": "Lab publications",
+   "url": "https://sites.google.com/view/lab4ai/publications"
+  },
+  {
+   "label": "Cyber & AI Workshop",
+   "url": "https://sites.google.com/view/cyber-ai-workshop/home"
+  },
+  {
+   "label": "ASU DoD grant news",
+   "url": "https://www.angelo.edu/live/news/19486-asu-wins-us-department-of-defense-grant-for"
+  },
+  {
+   "label": "Symposium photos",
+   "url": "https://photos.app.goo.gl/Xzt5y1cz9mDFYV646"
+  }
+ ],
+ "projects": [
+  {
+   "title": "Unified Cybersecurity Knowledge Graph (UCKG)",
+   "text": "Integrates open cybersecurity data sources, including CVE, CWE, MITRE ATT&CK and D3FEND, CAPEC, CPE, and CVSS, using the Unified Cybersecurity Ontology as its vocabulary. Now in its v3 rebuild, with an agentic Q&A engine on top.",
+   "tags": [
+    "Knowledge graph",
+    "Ontology",
+    "Text-to-Cypher"
+   ]
+  },
+  {
+   "title": "Knowledge Graph-based Explainable-AI Framework for Critical Infrastructure Security",
+   "text": "Combines knowledge graphs and explainable AI to improve the safety, reliability, and explainability of power, water, gas, transportation, and defense systems.",
+   "tags": [
+    "DoD / ARL",
+    "Aug 2024 – Jun 2026"
+   ],
+   "role": "PI: Dogdu · Co-PI: Choupani"
+  },
+  {
+   "title": "Cyber Threat Intelligence Framework Based on a Cybersecurity Knowledge Graph",
+   "text": "Extends an agent-based tool that builds a dynamic cybersecurity knowledge graph, adding threat and risk assessment with KG completion, graph embeddings and GNNs, federated and transfer learning across graphs, and explainable log analysis.",
+   "tags": [
+    "DoD / ARL",
+    "Aug 2024 – Jun 2026"
+   ],
+   "role": "PI: Choupani · Co-PI: Dogdu"
+  }
+ ],
+ "news": [
+  {
+   "date": "Fall 2026",
+   "text": "Weekly lab meetings and a bi-weekly training series covering Neo4j, UCKG, Cypher, and LLM agent integration."
+  },
+  {
+   "date": "May 1, 2026",
+   "text": "Nine posters (five graduate, four undergraduate) at the ASU Spring 2026 Research Symposium."
+  },
+  {
+   "date": "Apr 18, 2026",
+   "text": "Shane Waldrop wins the Oracle Track at the NAIPC Wichita Regional and advances to the December 2026 national championship.",
+   "url": "https://aipromptchamp.com/regional/wichita-2026"
+  },
+  {
+   "date": "Feb 2026",
+   "text": "Best Paper Award at the 5th IEEE International Conference on AI in Cybersecurity (University of Houston), with five ASU papers presented.",
+   "url": "https://www.researchgate.net/publication/400989755_Digital_Precognition_Teaching_Transformers_to_Map_Cyber_Threats_Before_Analysts_Can"
+  },
+  {
+   "date": "Fall 2025",
+   "text": "Fall 2025 Workshop on Cybersecurity and AI, co-hosted with Texas Tech and UT San Antonio; UCKG team presents at the ASU Fall 2025 Research Symposium.",
+   "url": "https://sites.google.com/view/cyber-ai-workshop/home"
+  }
+ ],
+ "leaders": [
+  {
+   "name": "Erdoğan Doğdu",
+   "role": "Director",
+   "note": "Professor of Computer Science",
+   "url": "https://scholar.google.com/citations?user=qf_m43MAAAAJ&hl=en"
+  },
+  {
+   "name": "Roya Choupani",
+   "role": "Co-director",
+   "note": "Associate Professor of Computer Science",
+   "url": "https://www.angelo.edu/live/profiles/11731-roya-choupani"
+  }
+ ],
+ "members": [
+  {
+   "name": "Shinhyuk Park",
+   "role": "MS AI"
+  },
+  {
+   "name": "Shane Waldrop",
+   "role": "MS CS",
+   "url": "https://www.linkedin.com/in/shane-waldrop-424183379/"
+  },
+  {
+   "name": "Sun Darith Heng",
+   "role": "MS CS"
+  },
+  {
+   "name": "Mahram D. Bahreini",
+   "role": "MS CS"
+  },
+  {
+   "name": "Maricia Spence",
+   "role": "MS AI"
+  },
+  {
+   "name": "Jesse Sullins",
+   "role": "MS CS"
+  },
+  {
+   "name": "Sawyer Cawthon",
+   "role": "BS CS"
+  },
+  {
+   "name": "Chesda Saroth",
+   "role": "BS CS"
+  },
+  {
+   "name": "Amiran Fields",
+   "role": "BS CS"
+  }
+ ],
+ "alumni": [
+  {
+   "name": "Bill Mitchell",
+   "role": "MS CS, 2026"
+  },
+  {
+   "name": "Kibrom Bahlibi",
+   "role": "MS CS, 2026",
+   "url": "https://www.linkedin.com/in/kibrom-esayas-bahlibi-632705248"
+  },
+  {
+   "name": "Vitaly Andrejeus",
+   "role": "MS CS, 2026",
+   "url": "https://www.linkedin.com/in/vitaly-andrejeus"
+  },
+  {
+   "name": "John DeLeon",
+   "role": "MS CS, 2025",
+   "note": "Texas Farm Bureau Insurance Companies",
+   "url": "https://www.linkedin.com/in/makingcodeio/"
+  },
+  {
+   "name": "Aaron Alacar",
+   "role": "MS CS, 2025"
+  },
+  {
+   "name": "Luan Le",
+   "role": "BS CS, 2026",
+   "url": "https://www.linkedin.com/in/luan-le-6182a5279/"
+  },
+  {
+   "name": "Tatum Beaugh",
+   "role": "BS CS, 2026",
+   "url": "https://tatumbeaugh.com/"
+  },
+  {
+   "name": "Serena Reese",
+   "role": "BS CS, 2026",
+   "url": "https://www.linkedin.com/in/sanren/"
+  },
+  {
+   "name": "Peyton Bubert",
+   "role": "BS CS, 2026"
+  },
+  {
+   "name": "Dohyeong Kwon",
+   "role": "BS CS, 2026"
+  },
+  {
+   "name": "Htoo Myat Maung",
+   "role": "BS CS, 2025",
+   "note": "Global Data Technologies",
+   "url": "https://www.linkedin.com/in/htoomyatmaung25/"
+  },
+  {
+   "name": "Sonpaorong Muchhim",
+   "role": "BS CS, 2025",
+   "url": "http://linkedin.com/in/sonpaorong-m/"
+  }
+ ],
+ "partners": [
+  "U.S. Army Research Laboratory (DoD)",
+  "Texas Tech University",
+  "UT San Antonio",
+  "Bowling Green State University",
+  "Baylor University",
+  "University of Houston"
+ ]
+}

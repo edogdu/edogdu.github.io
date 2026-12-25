@@ -1,0 +1,132 @@
+{
+ "name": "Erdoğan Doğdu",
+ "nameAscii": "Erdogan Dogdu",
+ "degree": "Ph.D.",
+ "title": "Professor of Computer Science",
+ "affiliation": "Angelo State University",
+ "affiliationUrl": "https://www.angelo.edu/content/profiles/9482-erdoan-dodu",
+ "role2": "Director, AI Lab · Former Chair, Department of Computer Science (2019–2025)",
+ "tagline": "I build knowledge graphs and applied AI that make cybersecurity and big data smarter.",
+ "rotating": [
+  "Knowledge Graphs",
+  "Cybersecurity",
+  "Applied Machine Learning",
+  "Big Data",
+  "Explainable AI"
+ ],
+ "bio": [
+  "I am a Professor of Computer Science at Angelo State University in San Angelo, Texas, where I direct the AI Lab. My research sits at the intersection of knowledge graphs, applied machine learning, and cybersecurity, with a long-running interest in big data and the semantic web.",
+  "My lab's current work builds cybersecurity knowledge graphs from threat-intelligence reports, uses LLMs for triple extraction and graph querying, and develops explainable detection for critical infrastructure, supported by the U.S. Army Research Laboratory, NSA, and TEES.",
+  "Before Angelo State I served on the faculty of Çankaya University, TOBB University of Economics and Technology, and Georgia State University. I earned my PhD and MS in Computer Science at Case Western Reserve University and my BS at Hacettepe University."
+ ],
+ "education": [
+  {
+   "degree": "PhD, Computer Science",
+   "school": "Case Western Reserve University, Cleveland, USA"
+  },
+  {
+   "degree": "MS, Computer Science",
+   "school": "Case Western Reserve University, Cleveland, USA"
+  },
+  {
+   "degree": "BS, Computer Science and Engineering",
+   "school": "Hacettepe University, Ankara, Turkey"
+  }
+ ],
+ "interests": [
+  {
+   "icon": "graph",
+   "title": "Knowledge Graphs",
+   "text": "Cybersecurity knowledge graphs, LLM-driven triple extraction and validation, text-to-Cypher querying, link prediction, and multi-hop reasoning over threat data."
+  },
+  {
+   "icon": "shield",
+   "title": "Cybersecurity",
+   "text": "Cyber threat intelligence, MITRE ATT&CK alignment, intrusion detection, cyber hygiene assessment, and resilient critical infrastructure."
+  },
+  {
+   "icon": "brain",
+   "title": "Applied Machine Learning",
+   "text": "Deep learning, federated learning, retrieval-augmented generation, and explainable AI for real-world, high-stakes settings."
+  },
+  {
+   "icon": "data",
+   "title": "Big Data",
+   "text": "Scalable data processing and analytics, linked data and the semantic web, IoT, and text mining."
+  }
+ ],
+ "contact": {
+  "email": "edogdu@angelo.edu",
+  "phone": "(325) 486-5444",
+  "lab": "AI Lab",
+  "address": [
+   "Department of Computer Science",
+   "Angelo State University",
+   "2601 W Avenue N. #11004",
+   "San Angelo, TX 76909"
+  ]
+ },
+ "links": {
+  "scholar": "https://scholar.google.com/citations?user=qf_m43MAAAAJ&hl=en",
+  "researchgate": "https://www.researchgate.net/profile/Erdogan_Dogdu",
+  "academia": "https://angelo.academia.edu/ErdoganDogdu",
+  "github": "https://github.com/edogdu",
+  "linkedin": "https://www.linkedin.com/in/erdogandogdu/",
+  "twitter": "https://twitter.com/erdogandogdu",
+  "cv": "https://www.angelo.edu/faculty/cv/edogdu.pdf"
+ },
+ "metrics": {
+  "hIndex": 24,
+  "citations": 4770,
+  "asOf": "Dec 2026",
+  "source": "Google Scholar"
+ },
+ "awards": [
+  {
+   "year": "2026",
+   "title": "Best Paper Award",
+   "where": "IEEE Conference on Generative AI for Secure Systems (GAISS)",
+   "what": "CypherAgent: Auditable Schema-Grounded Text-to-Cypher for CTI Knowledge Graphs"
+  },
+  {
+   "year": "2026",
+   "title": "Best Paper Award",
+   "where": "IEEE International Conference on AI in Cybersecurity (ICAIC)",
+   "what": "Digital Precognition: Teaching Transformers to Map Cyber Threats Before Analysts Can"
+  },
+  {
+   "year": "2024",
+   "title": "Best Paper Award",
+   "where": "Southwest Data Science Conference",
+   "what": "Toward a Unified Cybersecurity Knowledge Graph"
+  },
+  {
+   "year": "2025",
+   "title": "TEES Collaboration Award",
+   "where": "Texas A&M Engineering Experiment Station Annual Research Conference",
+   "what": "SIEMS: Secure and Intelligent Emergency Management System"
+  },
+  {
+   "year": "2024",
+   "title": "TEES Collaboration Award",
+   "where": "Texas A&M Engineering Experiment Station Annual Research Conference",
+   "what": "Trustworthy Cyber Intelligence"
+  },
+  {
+   "year": "2021",
+   "title": "TEES Collaboration Award",
+   "where": "Texas A&M Engineering Experiment Station Annual Research Conference",
+   "what": "A Deep-Defense Approach for Next-Gen Cyber-Resilient Interdependent Critical Infrastructure Systems"
+  },
+  {
+   "year": "2014",
+   "title": "IBM Shared University Research Award",
+   "where": "IBM",
+   "what": "Social Media Analytics"
+  }
+ ],
+ "memberships": [
+  "ACM",
+  "IEEE"
+ ]
+}
